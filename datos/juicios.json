@@ -1,0 +1,25 @@
+[
+  {
+    "NUMERO_DOCUMENTO": "1002955648",
+    "JUICIOS": [
+      {
+        "COMPETENCIA": "Competencia Técnica 1",
+        "RESULTADO": "Resultado esperado",
+        "JUICIO": "Aprobado",
+        "FECHA": "2025-10-01",
+        "INSTRUCTOR": "Juan Pérez"
+      },
+      {
+        "COMPETENCIA": "Competencia Técnica 2",
+        "RESULTADO": "Resultado esperado",
+        "JUICIO": "Por evaluar",
+        "FECHA": "2025-10-02",
+        "INSTRUCTOR": "Ana Gómez"
+      }
+    ]
+  },
+  {
+    "NUMERO_DOCUMENTO": "14652600",
+    "JUICIOS": []
+  }
+]
